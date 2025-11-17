@@ -1,2 +1,2 @@
 # PRJSAT
-Simulation of data transmission between a data center cloud on LEO orbit and ground station
+Simulation of data transmission between cloud of data center satellite on LEO orbit/lune  and ground station
